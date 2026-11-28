@@ -3,7 +3,7 @@
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 7,
+      "visits": 6,
       "industry": null
     },
     {
@@ -13,16 +13,16 @@
     },
     {
       "name": "OneRobotics (Shenzhen) Co., Ltd.",
-      "visits": 4,
-      "industry": null
-    },
-    {
-      "name": "Grapevine M\u00fcnchen GmbH",
-      "visits": 4,
+      "visits": 3,
       "industry": null
     },
     {
       "name": "JEBE Sant'Anna",
+      "visits": 2,
+      "industry": null
+    },
+    {
+      "name": "Grapevine M\u00fcnchen GmbH",
       "visits": 2,
       "industry": null
     },
@@ -33,10 +33,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-10-28",
-      "visits": 4
-    },
     {
       "date": "2026-10-29",
       "visits": 2
@@ -156,12 +152,16 @@
     {
       "date": "2026-11-27",
       "visits": 1
+    },
+    {
+      "date": "2026-11-28",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 19
+      "visits": 15
     },
     {
       "name": "google / organic",
@@ -175,18 +175,13 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 7,
+      "views": 6,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
       "path": "/robots/",
-      "views": 6,
-      "title": "Robots | MoveIt"
-    },
-    {
-      "path": "/install-moveit2/binary/",
       "views": 5,
-      "title": "MoveIt 2 Binary Install | MoveIt"
+      "title": "Robots | MoveIt"
     },
     {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
@@ -204,6 +199,11 @@
       "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
+      "path": "/install-moveit2/binary/",
+      "views": 3,
+      "title": "MoveIt 2 Binary Install | MoveIt"
+    },
+    {
       "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
       "views": 2,
       "title": "ROS 2 and VSCode | PickNik"
@@ -219,5 +219,5 @@
       "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-11-27T20:38:33.872964+00:00"
+  "updatedAt": "2026-11-28T19:30:04.265870+00:00"
 }
