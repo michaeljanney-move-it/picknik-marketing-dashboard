@@ -1,5 +1,5 @@
 {
-  "identifiedCompanies": 9,
+  "identifiedCompanies": 8,
   "topCompanies": [
     {
       "name": "Wind River",
@@ -22,21 +22,12 @@
       "industry": null
     },
     {
-      "name": "Grapevine M\u00fcnchen GmbH",
-      "visits": 2,
-      "industry": null
-    },
-    {
       "name": "IIITDM Kancheepuram",
       "visits": 1,
       "industry": null
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-10-29",
-      "visits": 2
-    },
     {
       "date": "2026-10-30",
       "visits": 1
@@ -156,12 +147,16 @@
     {
       "date": "2026-11-28",
       "visits": 0
+    },
+    {
+      "date": "2026-11-29",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 15
+      "visits": 13
     },
     {
       "name": "google / organic",
@@ -199,14 +194,14 @@
       "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
-      "path": "/install-moveit2/binary/",
-      "views": 3,
-      "title": "MoveIt 2 Binary Install | MoveIt"
-    },
-    {
       "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
       "views": 2,
       "title": "ROS 2 and VSCode | PickNik"
+    },
+    {
+      "path": "/install-moveit2/binary/",
+      "views": 1,
+      "title": "MoveIt 2 Binary Install | MoveIt"
     },
     {
       "path": "/hybrid-planning/fraunhofer/moveit/2022/02/03/Hybrid-planning-Welding-with-the-UR10e.html",
@@ -219,5 +214,5 @@
       "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-11-28T19:30:04.265870+00:00"
+  "updatedAt": "2026-11-29T19:53:30.106773+00:00"
 }
