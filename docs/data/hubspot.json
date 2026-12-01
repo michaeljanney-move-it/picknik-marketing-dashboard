@@ -1,55 +1,30 @@
 {
-  "leadTypes": [
-    {
-      "key": "Website Inbound",
-      "label": "Website Inbound",
-      "goal": null,
-      "count": 3
-    },
-    {
-      "key": "Upsell",
-      "label": "Upsell",
-      "goal": null,
-      "count": 3
-    },
-    {
-      "key": "(not set)",
-      "label": "(not set)",
-      "goal": null,
-      "count": 2
-    },
-    {
-      "key": "Networking / Referral",
-      "label": "Networking / Referral",
-      "goal": null,
-      "count": 2
-    }
-  ],
+  "leadTypes": [],
   "dealStages": [
     {
       "label": "1. Qualifying",
       "goal": 50,
-      "count": 106
+      "count": 115
     },
     {
       "label": "2. Qualified (BANT)",
       "goal": 20,
-      "count": 11
+      "count": 12
     },
     {
       "label": "3. Proposing & Negotiating",
       "goal": 10,
-      "count": 7
+      "count": 8
     },
     {
       "label": "4. Closing & Contracting",
       "goal": 3,
-      "count": 6
+      "count": 5
     }
   ],
   "dealOrigins": {
     "since": "2026-05-01",
-    "totalDeals": 233,
+    "totalDeals": 244,
     "counts": [
       {
         "name": "Website Inbound",
@@ -61,7 +36,7 @@
       },
       {
         "name": "Upsell",
-        "count": 34
+        "count": 45
       },
       {
         "name": "(not set)",
@@ -93,6 +68,6 @@
       "license": 0
     }
   },
-  "updatedAt": "2026-11-29T19:53:25.308319+00:00",
-  "period": "November 2026"
+  "updatedAt": "2026-12-01T00:55:55.701613+00:00",
+  "period": "December 2026"
 }

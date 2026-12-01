@@ -1,14 +1,14 @@
 {
-  "identifiedCompanies": 8,
+  "identifiedCompanies": 7,
   "topCompanies": [
     {
-      "name": "Wind River",
+      "name": "China Internet Network Information Center (CNNIC)",
       "visits": 6,
       "industry": null
     },
     {
-      "name": "China Internet Network Information Center (CNNIC)",
-      "visits": 6,
+      "name": "Wind River",
+      "visits": 5,
       "industry": null
     },
     {
@@ -28,14 +28,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-10-30",
-      "visits": 1
-    },
-    {
-      "date": "2026-10-31",
-      "visits": 1
-    },
     {
       "date": "2026-11-01",
       "visits": 1
@@ -151,12 +143,20 @@
     {
       "date": "2026-11-29",
       "visits": 0
+    },
+    {
+      "date": "2026-11-30",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-01",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 13
+      "visits": 11
     },
     {
       "name": "google / organic",
@@ -170,7 +170,7 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 6,
+      "views": 5,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
@@ -207,12 +207,7 @@
       "path": "/hybrid-planning/fraunhofer/moveit/2022/02/03/Hybrid-planning-Welding-with-the-UR10e.html",
       "views": 1,
       "title": "Hybrid Planning - Welding with the UR10e | PickNik"
-    },
-    {
-      "path": "/services/solution-studies/",
-      "views": 1,
-      "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-11-29T19:53:30.106773+00:00"
+  "updatedAt": "2026-12-01T00:55:59.728860+00:00"
 }
