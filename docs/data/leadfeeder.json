@@ -8,16 +8,16 @@
     },
     {
       "name": "Wind River",
-      "visits": 5,
-      "industry": null
-    },
-    {
-      "name": "OneRobotics (Shenzhen) Co., Ltd.",
-      "visits": 3,
+      "visits": 4,
       "industry": null
     },
     {
       "name": "JEBE Sant'Anna",
+      "visits": 2,
+      "industry": null
+    },
+    {
+      "name": "OneRobotics (Shenzhen) Co., Ltd.",
       "visits": 2,
       "industry": null
     },
@@ -29,12 +29,8 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-01",
-      "visits": 1
-    },
-    {
       "date": "2026-11-02",
-      "visits": 2
+      "visits": 1
     },
     {
       "date": "2026-11-03",
@@ -151,12 +147,16 @@
     {
       "date": "2026-12-01",
       "visits": 0
+    },
+    {
+      "date": "2026-12-02",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 11
+      "visits": 9
     },
     {
       "name": "google / organic",
@@ -170,13 +170,8 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 5,
+      "views": 4,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
-    },
-    {
-      "path": "/robots/",
-      "views": 5,
-      "title": "Robots | MoveIt"
     },
     {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
@@ -194,6 +189,11 @@
       "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
+      "path": "/robots/",
+      "views": 3,
+      "title": "Robots | MoveIt"
+    },
+    {
       "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
       "views": 2,
       "title": "ROS 2 and VSCode | PickNik"
@@ -209,5 +209,5 @@
       "title": "Hybrid Planning - Welding with the UR10e | PickNik"
     }
   ],
-  "updatedAt": "2026-12-01T00:55:59.728860+00:00"
+  "updatedAt": "2026-12-02T10:01:45.821742+00:00"
 }
