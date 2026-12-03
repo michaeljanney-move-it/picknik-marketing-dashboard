@@ -8,7 +8,7 @@
     },
     {
       "name": "Wind River",
-      "visits": 4,
+      "visits": 3,
       "industry": null
     },
     {
@@ -28,10 +28,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-02",
-      "visits": 1
-    },
     {
       "date": "2026-11-03",
       "visits": 0
@@ -151,12 +147,16 @@
     {
       "date": "2026-12-02",
       "visits": 0
+    },
+    {
+      "date": "2026-12-03",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 9
+      "visits": 8
     },
     {
       "name": "google / organic",
@@ -169,11 +169,6 @@
   ],
   "topPages": [
     {
-      "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 4,
-      "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
-    },
-    {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
       "views": 4,
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
@@ -182,6 +177,11 @@
       "path": "/",
       "views": 3,
       "title": "MoveIt Motion Planning Framework"
+    },
+    {
+      "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
+      "views": 3,
+      "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
       "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
@@ -209,5 +209,5 @@
       "title": "Hybrid Planning - Welding with the UR10e | PickNik"
     }
   ],
-  "updatedAt": "2026-12-02T10:01:45.821742+00:00"
+  "updatedAt": "2026-12-03T14:24:16.918412+00:00"
 }
