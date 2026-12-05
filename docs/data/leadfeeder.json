@@ -1,5 +1,5 @@
 {
-  "identifiedCompanies": 8,
+  "identifiedCompanies": 7,
   "topCompanies": [
     {
       "name": "China Internet Network Information Center (CNNIC)",
@@ -33,10 +33,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-04",
-      "visits": 1
-    },
     {
       "date": "2026-11-05",
       "visits": 0
@@ -156,6 +152,10 @@
     {
       "date": "2026-12-04",
       "visits": 2
+    },
+    {
+      "date": "2026-12-05",
+      "visits": 0
     }
   ],
   "sources": [
@@ -165,7 +165,7 @@
     },
     {
       "name": "google / organic",
-      "visits": 6
+      "visits": 5
     },
     {
       "name": "github.com / referral",
@@ -185,7 +185,7 @@
     },
     {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
-      "views": 4,
+      "views": 3,
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     },
     {
@@ -207,12 +207,7 @@
       "path": "/install-moveit2/binary/",
       "views": 1,
       "title": "MoveIt 2 Binary Install | MoveIt"
-    },
-    {
-      "path": "/hybrid-planning/fraunhofer/moveit/2022/02/03/Hybrid-planning-Welding-with-the-UR10e.html",
-      "views": 1,
-      "title": "Hybrid Planning - Welding with the UR10e | PickNik"
     }
   ],
-  "updatedAt": "2026-12-04T20:15:17.827694+00:00"
+  "updatedAt": "2026-12-05T19:50:17.114174+00:00"
 }
