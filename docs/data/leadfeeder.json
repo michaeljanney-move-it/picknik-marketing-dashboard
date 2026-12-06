@@ -2,12 +2,12 @@
   "identifiedCompanies": 7,
   "topCompanies": [
     {
-      "name": "China Internet Network Information Center (CNNIC)",
-      "visits": 6,
+      "name": "Wind River",
+      "visits": 4,
       "industry": null
     },
     {
-      "name": "Wind River",
+      "name": "China Internet Network Information Center (CNNIC)",
       "visits": 4,
       "industry": null
     },
@@ -34,12 +34,8 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-05",
-      "visits": 0
-    },
-    {
       "date": "2026-11-06",
-      "visits": 3
+      "visits": 1
     },
     {
       "date": "2026-11-07",
@@ -156,16 +152,20 @@
     {
       "date": "2026-12-05",
       "visits": 0
+    },
+    {
+      "date": "2026-12-06",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 9
+      "visits": 8
     },
     {
       "name": "google / organic",
-      "visits": 5
+      "visits": 4
     },
     {
       "name": "github.com / referral",
@@ -185,12 +185,12 @@
     },
     {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
-      "views": 3,
+      "views": 2,
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     },
     {
       "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
-      "views": 3,
+      "views": 2,
       "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
@@ -209,5 +209,5 @@
       "title": "MoveIt 2 Binary Install | MoveIt"
     }
   ],
-  "updatedAt": "2026-12-05T19:50:17.114174+00:00"
+  "updatedAt": "2026-12-06T19:50:25.876361+00:00"
 }
