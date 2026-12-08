@@ -1,9 +1,9 @@
 {
-  "identifiedCompanies": 7,
+  "identifiedCompanies": 6,
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 4,
+      "visits": 5,
       "industry": null
     },
     {
@@ -25,22 +25,9 @@
       "name": "OneRobotics (Shenzhen) Co., Ltd.",
       "visits": 1,
       "industry": null
-    },
-    {
-      "name": "IIITDM Kancheepuram",
-      "visits": 1,
-      "industry": null
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-06",
-      "visits": 1
-    },
-    {
-      "date": "2026-11-07",
-      "visits": 0
-    },
     {
       "date": "2026-11-08",
       "visits": 0
@@ -156,12 +143,20 @@
     {
       "date": "2026-12-06",
       "visits": 0
+    },
+    {
+      "date": "2026-12-07",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-08",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 8
+      "visits": 9
     },
     {
       "name": "google / organic",
@@ -169,13 +164,13 @@
     },
     {
       "name": "github.com / referral",
-      "visits": 3
+      "visits": 2
     }
   ],
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 4,
+      "views": 5,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
@@ -202,12 +197,7 @@
       "path": "/robots/",
       "views": 2,
       "title": "Robots | MoveIt"
-    },
-    {
-      "path": "/install-moveit2/binary/",
-      "views": 1,
-      "title": "MoveIt 2 Binary Install | MoveIt"
     }
   ],
-  "updatedAt": "2026-12-06T19:50:25.876361+00:00"
+  "updatedAt": "2026-12-08T01:11:39.387737+00:00"
 }
