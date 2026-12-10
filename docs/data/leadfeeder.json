@@ -1,9 +1,9 @@
 {
-  "identifiedCompanies": 6,
+  "identifiedCompanies": 5,
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 5,
+      "visits": 6,
       "industry": null
     },
     {
@@ -20,25 +20,12 @@
       "name": "CIMC",
       "visits": 1,
       "industry": null
-    },
-    {
-      "name": "OneRobotics (Shenzhen) Co., Ltd.",
-      "visits": 1,
-      "industry": null
     }
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-08",
-      "visits": 0
-    },
-    {
-      "date": "2026-11-09",
-      "visits": 0
-    },
-    {
       "date": "2026-11-10",
-      "visits": 1
+      "visits": 0
     },
     {
       "date": "2026-11-11",
@@ -151,6 +138,14 @@
     {
       "date": "2026-12-08",
       "visits": 0
+    },
+    {
+      "date": "2026-12-09",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-10",
+      "visits": 0
     }
   ],
   "sources": [
@@ -170,7 +165,7 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 5,
+      "views": 6,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
@@ -192,12 +187,7 @@
       "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
       "views": 2,
       "title": "ROS 2 and VSCode | PickNik"
-    },
-    {
-      "path": "/robots/",
-      "views": 2,
-      "title": "Robots | MoveIt"
     }
   ],
-  "updatedAt": "2026-12-08T23:02:42.116065+00:00"
+  "updatedAt": "2026-12-10T02:19:53.352873+00:00"
 }
