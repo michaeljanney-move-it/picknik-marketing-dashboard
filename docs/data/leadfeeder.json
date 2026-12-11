@@ -3,7 +3,7 @@
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 6,
+      "visits": 7,
       "industry": null
     },
     {
@@ -23,10 +23,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-10",
-      "visits": 0
-    },
     {
       "date": "2026-11-11",
       "visits": 0
@@ -145,13 +141,17 @@
     },
     {
       "date": "2026-12-10",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-11",
       "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 9
+      "visits": 10
     },
     {
       "name": "google / organic",
@@ -165,7 +165,7 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 6,
+      "views": 7,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
@@ -189,5 +189,5 @@
       "title": "ROS 2 and VSCode | PickNik"
     }
   ],
-  "updatedAt": "2026-12-10T02:19:53.352873+00:00"
+  "updatedAt": "2026-12-11T05:13:18.077168+00:00"
 }
