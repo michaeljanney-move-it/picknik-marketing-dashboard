@@ -8,7 +8,7 @@
     },
     {
       "name": "China Internet Network Information Center (CNNIC)",
-      "visits": 4,
+      "visits": 6,
       "industry": null
     },
     {
@@ -23,10 +23,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-12",
-      "visits": 0
-    },
     {
       "date": "2026-11-13",
       "visits": 2
@@ -145,17 +141,21 @@
     },
     {
       "date": "2026-12-12",
+      "visits": 2
+    },
+    {
+      "date": "2026-12-13",
       "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 11
+      "visits": 12
     },
     {
       "name": "google / organic",
-      "visits": 4
+      "visits": 5
     },
     {
       "name": "github.com / referral",
@@ -174,14 +174,14 @@
       "title": "MoveIt Motion Planning Framework"
     },
     {
-      "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
-      "views": 2,
-      "title": "Guide to Cartesian Planners in MoveIt | PickNik"
+      "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
+      "views": 3,
+      "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
-      "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
-      "views": 2,
-      "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
+      "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
+      "views": 3,
+      "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     },
     {
       "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
@@ -189,5 +189,5 @@
       "title": "ROS 2 and VSCode | PickNik"
     }
   ],
-  "updatedAt": "2026-12-12T05:01:24.741008+00:00"
+  "updatedAt": "2026-12-13T03:52:19.386601+00:00"
 }
