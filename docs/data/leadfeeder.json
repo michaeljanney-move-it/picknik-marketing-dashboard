@@ -1,5 +1,5 @@
 {
-  "identifiedCompanies": 5,
+  "identifiedCompanies": 4,
   "topCompanies": [
     {
       "name": "Wind River",
@@ -12,21 +12,12 @@
       "industry": null
     },
     {
-      "name": "JEBE Sant'Anna",
-      "visits": 2,
-      "industry": null
-    },
-    {
       "name": "CIMC",
       "visits": 1,
       "industry": null
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-13",
-      "visits": 2
-    },
     {
       "date": "2026-11-14",
       "visits": 0
@@ -146,6 +137,10 @@
     {
       "date": "2026-12-13",
       "visits": 0
+    },
+    {
+      "date": "2026-12-14",
+      "visits": 0
     }
   ],
   "sources": [
@@ -155,7 +150,7 @@
     },
     {
       "name": "google / organic",
-      "visits": 5
+      "visits": 3
     },
     {
       "name": "github.com / referral",
@@ -182,12 +177,7 @@
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
       "views": 3,
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
-    },
-    {
-      "path": "/vscode/docker/ros2/2024/01/23/ROS2-and-VSCode.html",
-      "views": 2,
-      "title": "ROS 2 and VSCode | PickNik"
     }
   ],
-  "updatedAt": "2026-12-13T03:52:19.386601+00:00"
+  "updatedAt": "2026-12-14T03:10:09.367543+00:00"
 }
