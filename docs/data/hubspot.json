@@ -14,12 +14,12 @@
     {
       "label": "3. Proposing & Negotiating",
       "goal": 10,
-      "count": 6
+      "count": 7
     },
     {
       "label": "4. Closing & Contracting",
       "goal": 3,
-      "count": 7
+      "count": 6
     }
   ],
   "dealOrigins": {
@@ -39,23 +39,23 @@
         "count": 45
       },
       {
-        "name": "(not set)",
-        "count": 24
-      },
-      {
         "name": "Networking / Referral",
         "count": 16
       },
       {
-        "name": "Outbound",
-        "count": 5
-      },
-      {
-        "name": "RoboBusiness 2024",
-        "count": 1
+        "name": "(not set)",
+        "count": 13
       },
       {
         "name": "Renewal",
+        "count": 13
+      },
+      {
+        "name": "Outbound",
+        "count": 4
+      },
+      {
+        "name": "RoboBusiness 2024",
         "count": 1
       }
     ]
@@ -68,6 +68,6 @@
       "license": 0
     }
   },
-  "updatedAt": "2026-12-14T03:10:05.090126+00:00",
+  "updatedAt": "2026-12-15T09:25:04.780485+00:00",
   "period": "December 2026"
 }

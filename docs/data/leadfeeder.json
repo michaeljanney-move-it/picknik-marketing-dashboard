@@ -19,10 +19,6 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-14",
-      "visits": 0
-    },
-    {
       "date": "2026-11-15",
       "visits": 0
     },
@@ -141,6 +137,10 @@
     {
       "date": "2026-12-14",
       "visits": 0
+    },
+    {
+      "date": "2026-12-15",
+      "visits": 0
     }
   ],
   "sources": [
@@ -179,5 +179,5 @@
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     }
   ],
-  "updatedAt": "2026-12-14T03:10:09.367543+00:00"
+  "updatedAt": "2026-12-15T09:25:10.783465+00:00"
 }
