@@ -1,9 +1,9 @@
 {
-  "identifiedCompanies": 4,
+  "identifiedCompanies": 5,
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 8,
+      "visits": 7,
       "industry": null
     },
     {
@@ -19,12 +19,8 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-15",
-      "visits": 0
-    },
-    {
       "date": "2026-11-16",
-      "visits": 2
+      "visits": 1
     },
     {
       "date": "2026-11-17",
@@ -140,17 +136,21 @@
     },
     {
       "date": "2026-12-15",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-16",
       "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 12
+      "visits": 11
     },
     {
       "name": "google / organic",
-      "visits": 3
+      "visits": 4
     },
     {
       "name": "github.com / referral",
@@ -160,12 +160,12 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 8,
+      "views": 7,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
       "path": "/",
-      "views": 4,
+      "views": 5,
       "title": "MoveIt Motion Planning Framework"
     },
     {
@@ -179,5 +179,5 @@
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     }
   ],
-  "updatedAt": "2026-12-15T09:25:10.783465+00:00"
+  "updatedAt": "2026-12-16T05:31:55.115680+00:00"
 }
