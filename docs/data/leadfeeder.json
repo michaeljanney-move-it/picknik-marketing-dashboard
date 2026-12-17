@@ -2,12 +2,12 @@
   "identifiedCompanies": 5,
   "topCompanies": [
     {
-      "name": "Wind River",
-      "visits": 7,
+      "name": "China Internet Network Information Center (CNNIC)",
+      "visits": 6,
       "industry": null
     },
     {
-      "name": "China Internet Network Information Center (CNNIC)",
+      "name": "Wind River",
       "visits": 6,
       "industry": null
     },
@@ -18,10 +18,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-16",
-      "visits": 1
-    },
     {
       "date": "2026-11-17",
       "visits": 0
@@ -141,12 +137,16 @@
     {
       "date": "2026-12-16",
       "visits": 0
+    },
+    {
+      "date": "2026-12-17",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 11
+      "visits": 10
     },
     {
       "name": "google / organic",
@@ -160,7 +160,7 @@
   "topPages": [
     {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 7,
+      "views": 6,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
@@ -179,5 +179,5 @@
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     }
   ],
-  "updatedAt": "2026-12-16T20:44:53.606559+00:00"
+  "updatedAt": "2026-12-17T17:36:50.253396+00:00"
 }

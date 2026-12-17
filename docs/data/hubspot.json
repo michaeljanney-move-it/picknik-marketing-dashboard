@@ -1,10 +1,17 @@
 {
-  "leadTypes": [],
+  "leadTypes": [
+    {
+      "key": "Website Inbound",
+      "label": "Website Inbound",
+      "goal": null,
+      "count": 1
+    }
+  ],
   "dealStages": [
     {
       "label": "1. Qualifying",
       "goal": 50,
-      "count": 116
+      "count": 117
     },
     {
       "label": "2. Qualified (BANT)",
@@ -24,11 +31,11 @@
   ],
   "dealOrigins": {
     "since": "2026-05-01",
-    "totalDeals": 244,
+    "totalDeals": 245,
     "counts": [
       {
         "name": "Website Inbound",
-        "count": 91
+        "count": 92
       },
       {
         "name": "Conferences / Events",
@@ -68,6 +75,6 @@
       "license": 0
     }
   },
-  "updatedAt": "2026-12-16T20:44:48.430282+00:00",
+  "updatedAt": "2026-12-17T17:36:45.285919+00:00",
   "period": "December 2026"
 }
