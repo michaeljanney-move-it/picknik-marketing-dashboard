@@ -11,17 +11,17 @@
     {
       "label": "1. Qualifying",
       "goal": 50,
-      "count": 117
+      "count": 116
     },
     {
       "label": "2. Qualified (BANT)",
       "goal": 20,
-      "count": 11
+      "count": 10
     },
     {
       "label": "3. Proposing & Negotiating",
       "goal": 10,
-      "count": 7
+      "count": 9
     },
     {
       "label": "4. Closing & Contracting",
@@ -75,6 +75,6 @@
       "license": 0
     }
   },
-  "updatedAt": "2026-12-17T17:36:45.285919+00:00",
+  "updatedAt": "2026-12-18T17:20:41.276623+00:00",
   "period": "December 2026"
 }

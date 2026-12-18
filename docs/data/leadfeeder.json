@@ -1,5 +1,5 @@
 {
-  "identifiedCompanies": 5,
+  "identifiedCompanies": 6,
   "topCompanies": [
     {
       "name": "China Internet Network Information Center (CNNIC)",
@@ -18,10 +18,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-17",
-      "visits": 0
-    },
     {
       "date": "2026-11-18",
       "visits": 0
@@ -140,13 +136,17 @@
     },
     {
       "date": "2026-12-17",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-18",
       "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 10
+      "visits": 11
     },
     {
       "name": "google / organic",
@@ -177,7 +177,12 @@
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
       "views": 3,
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
+    },
+    {
+      "path": "/services/solution-studies/",
+      "views": 1,
+      "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-12-17T17:36:50.253396+00:00"
+  "updatedAt": "2026-12-18T17:20:45.351282+00:00"
 }
