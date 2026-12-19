@@ -19,10 +19,6 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-18",
-      "visits": 0
-    },
-    {
       "date": "2026-11-19",
       "visits": 0
     },
@@ -141,6 +137,10 @@
     {
       "date": "2026-12-18",
       "visits": 0
+    },
+    {
+      "date": "2026-12-19",
+      "visits": 0
     }
   ],
   "sources": [
@@ -184,5 +184,5 @@
       "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-12-18T17:20:45.351282+00:00"
+  "updatedAt": "2026-12-19T16:28:49.715465+00:00"
 }
