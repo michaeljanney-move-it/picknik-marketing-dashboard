@@ -1,5 +1,5 @@
 {
-  "identifiedCompanies": 6,
+  "identifiedCompanies": 7,
   "topCompanies": [
     {
       "name": "China Internet Network Information Center (CNNIC)",
@@ -12,16 +12,17 @@
       "industry": null
     },
     {
+      "name": "NDT Solutions",
+      "visits": 1,
+      "industry": null
+    },
+    {
       "name": "CIMC",
       "visits": 1,
       "industry": null
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-20",
-      "visits": 0
-    },
     {
       "date": "2026-11-21",
       "visits": 0
@@ -141,6 +142,10 @@
     {
       "date": "2026-12-20",
       "visits": 0
+    },
+    {
+      "date": "2026-12-21",
+      "visits": 1
     }
   ],
   "sources": [
@@ -150,7 +155,7 @@
     },
     {
       "name": "google / organic",
-      "visits": 4
+      "visits": 5
     },
     {
       "name": "github.com / referral",
@@ -159,14 +164,14 @@
   ],
   "topPages": [
     {
+      "path": "/",
+      "views": 6,
+      "title": "Robotics Solutions Company | Robotics Software | PickNik"
+    },
+    {
       "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
       "views": 6,
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
-    },
-    {
-      "path": "/",
-      "views": 5,
-      "title": "MoveIt Motion Planning Framework"
     },
     {
       "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
@@ -184,5 +189,5 @@
       "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
     }
   ],
-  "updatedAt": "2026-12-20T16:46:20.615684+00:00"
+  "updatedAt": "2026-12-21T20:45:27.212301+00:00"
 }
