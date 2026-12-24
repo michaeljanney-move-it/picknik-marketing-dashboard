@@ -2,13 +2,13 @@
   "identifiedCompanies": 7,
   "topCompanies": [
     {
-      "name": "China Internet Network Information Center (CNNIC)",
+      "name": "Wind River",
       "visits": 6,
       "industry": null
     },
     {
-      "name": "Wind River",
-      "visits": 6,
+      "name": "China Internet Network Information Center (CNNIC)",
+      "visits": 2,
       "industry": null
     },
     {
@@ -23,10 +23,6 @@
     }
   ],
   "dailyVisits": [
-    {
-      "date": "2026-11-23",
-      "visits": 4
-    },
     {
       "date": "2026-11-24",
       "visits": 0
@@ -146,16 +142,20 @@
     {
       "date": "2026-12-23",
       "visits": 0
+    },
+    {
+      "date": "2026-12-24",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 11
+      "visits": 9
     },
     {
       "name": "google / organic",
-      "visits": 5
+      "visits": 3
     },
     {
       "name": "github.com / referral",
@@ -174,20 +174,20 @@
       "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
+      "path": "/services/solution-studies/",
+      "views": 1,
+      "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
+    },
+    {
       "path": "/moveit/ros2/servo/jog/2020/09/09/moveit2-servo.html",
-      "views": 3,
+      "views": 1,
       "title": "Introducing MoveIt Servo in ROS 2 | MoveIt"
     },
     {
       "path": "/cartesian%20planners/moveit/motion%20planning/2021/01/07/guide-to-cartesian-planners-in-moveit.html",
-      "views": 3,
-      "title": "Guide to Cartesian Planners in MoveIt | PickNik"
-    },
-    {
-      "path": "/services/solution-studies/",
       "views": 1,
-      "title": "Robotics Solution Study | Feasibility & Risk Assessment | PickNik"
+      "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     }
   ],
-  "updatedAt": "2026-12-23T18:37:28.175768+00:00"
+  "updatedAt": "2026-12-24T18:15:18.793958+00:00"
 }
