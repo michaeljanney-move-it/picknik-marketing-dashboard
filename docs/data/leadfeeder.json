@@ -1,9 +1,9 @@
 {
-  "identifiedCompanies": 7,
+  "identifiedCompanies": 6,
   "topCompanies": [
     {
       "name": "Wind River",
-      "visits": 6,
+      "visits": 5,
       "industry": null
     },
     {
@@ -24,12 +24,8 @@
   ],
   "dailyVisits": [
     {
-      "date": "2026-11-26",
-      "visits": 2
-    },
-    {
       "date": "2026-11-27",
-      "visits": 1
+      "visits": 0
     },
     {
       "date": "2026-11-28",
@@ -146,32 +142,32 @@
     {
       "date": "2026-12-26",
       "visits": 0
+    },
+    {
+      "date": "2026-12-27",
+      "visits": 0
     }
   ],
   "sources": [
     {
       "name": "direct",
-      "visits": 9
+      "visits": 8
     },
     {
       "name": "google / organic",
       "visits": 3
-    },
-    {
-      "name": "github.com / referral",
-      "visits": 2
     }
   ],
   "topPages": [
     {
-      "path": "/",
-      "views": 6,
-      "title": "Robotics Solutions Company | Robotics Software | PickNik"
+      "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
+      "views": 5,
+      "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
     },
     {
-      "path": "/roscon/workshop/2025/moveit/2025/10/06/Hands-On-Workshop-with-ROS-2-and-MoveIt-Pro-at-ROSCon-2025.html",
-      "views": 6,
-      "title": "Hands-On Workshop with ROS\u00a02 and MoveIt Pro at ROSCon 2 | PickNik"
+      "path": "/",
+      "views": 3,
+      "title": "Robotics Solutions Company | Robotics Software | PickNik"
     },
     {
       "path": "/services/solution-studies/",
@@ -189,5 +185,5 @@
       "title": "Guide to Cartesian Planners in MoveIt | PickNik"
     }
   ],
-  "updatedAt": "2026-12-26T17:16:28.704854+00:00"
+  "updatedAt": "2026-12-27T17:45:37.387466+00:00"
 }
