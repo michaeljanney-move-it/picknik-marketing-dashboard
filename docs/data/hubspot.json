@@ -1,12 +1,5 @@
 {
-  "leadTypes": [
-    {
-      "key": "Website Inbound",
-      "label": "Website Inbound",
-      "goal": null,
-      "count": 1
-    }
-  ],
+  "leadTypes": [],
   "dealStages": [
     {
       "label": "1. Qualifying",
@@ -68,13 +61,13 @@
     ]
   },
   "closedWon": {
-    "periodLabel": "Q4 2026",
+    "periodLabel": "Q1 2027",
     "deals": [],
     "totals": {
       "amount": 0,
       "license": 0
     }
   },
-  "updatedAt": "2026-12-31T19:28:30.196483+00:00",
-  "period": "December 2026"
+  "updatedAt": "2027-01-01T19:24:43.511028+00:00",
+  "period": "January 2027"
 }
